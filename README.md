@@ -25,6 +25,9 @@ launched from a terminal that is the *terminal*, not the tool. Wrapping in
 an `.app` and launching via `open` (or Login Items) makes the tool itself
 the granted identity, so no terminal ever needs Accessibility permission.
 
+This is a generic branch, feel free to check out an out-of-the-box branch that works with Brave Browser at:[BraveFocus](https://github.com/Neilos-Thumm/BraveFocus)
+
+
 ## How it works
 
 - Registers global hotkeys Cmd+Shift+1..9 via the Carbon hotkey API
